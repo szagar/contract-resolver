@@ -39,7 +39,7 @@ from .protocol import OptionResolver
 from .select import select_contract
 from .structure_resolver import StructureResolver
 
-__version__ = "0.1.0"
+__version__ = "0.1.1"
 
 __all__ = [
     # description

@@ -1,6 +1,6 @@
 [project]
 name = "contract-resolver"
-version = "0.1.0"
+version = "0.1.1"
 description = "Resolve declarative option-structure descriptions into concrete, identified option contracts — source-agnostic and backtest-safe."
 readme = "README.md"
 authors = [
@@ -43,7 +43,7 @@ Issues = "https://github.com/szagar/contract-resolver/issues"
 # cleanly when consumed as a git dependency and a tag of it fixes what it was built against:
 # a relative path dep only works in a co-checkout layout, and a branch moves under a tag
 # (zts-lab HANDOFF.md §2 item 7 and §3: by tag, never by branch).
-security-universe = { git = "https://github.com/szagar/security-universe.git", tag = "v0.1.0" }
+security-universe = { git = "https://github.com/szagar/security-universe.git", tag = "v0.2.0" }
 dxlink-client = { git = "https://github.com/szagar/dxlink-client.git", tag = "v0.1.0" }
 
 [build-system]
