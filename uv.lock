@@ -88,7 +88,7 @@ wheels = [
 
 [[package]]
 name = "contract-resolver"
-version = "0.1.0"
+version = "0.1.1"
 source = { editable = "." }
 dependencies = [
     { name = "pydantic" },
@@ -121,7 +121,7 @@ requires-dist = [
     { name = "httpx", marker = "extra == 'broker'", specifier = ">=0.26.0" },
     { name = "httpx", marker = "extra == 'massive'", specifier = ">=0.26.0" },
     { name = "pydantic", specifier = ">=2.13.4" },
-    { name = "security-universe", git = "https://github.com/szagar/security-universe.git?tag=v0.1.0" },
+    { name = "security-universe", git = "https://github.com/szagar/security-universe.git?tag=v0.2.0" },
 ]
 provides-extras = ["massive", "broker"]
 
@@ -626,8 +626,8 @@ wheels = [
 
 [[package]]
 name = "security-universe"
-version = "0.1.0"
-source = { git = "https://github.com/szagar/security-universe.git?tag=v0.1.0#81768a0c50cf65646f8db1655febf6d57c023bf6" }
+version = "0.2.0"
+source = { git = "https://github.com/szagar/security-universe.git?tag=v0.2.0#c33c21d0e455afcb9faa329af049acf0b423ba1e" }
 dependencies = [
     { name = "pydantic" },
     { name = "pyyaml" },
